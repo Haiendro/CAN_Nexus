@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "TIIO42")(type "KiCad")(uri "${KIPRJMOD}/TIIO42.pretty")(options "")(descr "TI ISO1042 SOIC-16 wide-body footprint"))
+  (lib (name "isolator")(type "KiCad")(uri "${KIPRJMOD}/isolator.pretty")(options "")(descr "Mornsun B0505S-1WR2 SIP footprint"))
+)

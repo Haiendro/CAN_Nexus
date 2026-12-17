@@ -1,0 +1,43 @@
+# ---- KiCad ----
+# Local, per-user editor state (window layout, last zoom, active layer)
+*.kicad_prl
+
+# Auto-generated backups
+*-backups/
+_autosave-*
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.bak
+*.kicad_pro-bak
+
+# Lock files
+~*.lck
+*.lck
+
+# Netlists / intermediates regenerated from source
+*.net
+*.xml
+*.cmp
+
+# Fabrication + export output (regenerate from source; see README)
+fab/
+gerbers/
+*.gbr
+*.gbrjob
+*.drl
+*.ps
+*.dxf
+*.pos
+*.rpt
+*.d356
+
+# 3D export
+*.step
+*.stp
+*.wrl
+*.wings
+
+# ---- OS ----
+Thumbs.db
+desktop.ini
+.DS_Store

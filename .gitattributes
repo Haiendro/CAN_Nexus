@@ -1,0 +1,24 @@
+# Keep KiCad's s-expression and JSON files LF on every platform.
+# Without this, Windows checkouts rewrite them to CRLF and every
+# cross-platform commit shows the whole file as changed.
+*.kicad_sch   text eol=lf
+*.kicad_pcb   text eol=lf
+*.kicad_pro   text eol=lf
+*.kicad_sym   text eol=lf
+*.kicad_mod   text eol=lf
+*.kicad_dru   text eol=lf
+*.kicad_wks   text eol=lf
+sym-lib-table text eol=lf
+fp-lib-table  text eol=lf
+
+*.md          text eol=lf
+.gitignore    text eol=lf
+.gitattributes text eol=lf
+
+# Treat exported binaries as binary
+*.pdf  binary
+*.step binary
+*.stp  binary
+*.wrl  binary
+*.png  binary
+*.jpg  binary
